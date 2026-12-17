@@ -9,6 +9,7 @@ A featherweight (<5 KB), zero-dependency **Wall of Love, Dynamic SVG Card, & Cus
 [![GitHub README SVG Card](https://img.shields.io/badge/Free%20Tool-README%20%26%20Email%20SVG%20Card-0D6E4F)](https://getvouchkit.cloud.run/tools/github-readme-testimonial)
 [![Free Trust Badge](https://img.shields.io/badge/Free%20Tool-Star%20Badge%20Generator-D97706)](https://getvouchkit.cloud.run/tools/star-rating-badge)
 [![Interactive Portal](https://img.shields.io/badge/Live%20Demos-GitHub%20Pages-0F766E)](https://lordcj.github.io/vouchkit-wall-embed/)
+- **Agency Multi-Client Kit (Shopify Liquid, Webflow, Framer — $29 one-time unlimited spaces):** [lordcj.github.io/vouchkit-wall-embed/agencies.html](https://lordcj.github.io/vouchkit-wall-embed/agencies.html)
 
 ---
 
