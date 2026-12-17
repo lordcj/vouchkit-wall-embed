@@ -1,17 +1,20 @@
 # VouchKit Wall of Love Embed Kit
 
-A featherweight (<5 KB), zero-dependency **Wall of Love & Customer Testimonial Embed** starter kit for **HTML, React, Next.js, Framer, Webflow, and Shopify**—powered by [VouchKit](https://getvouchkit.cloud.run).
+A featherweight (<5 KB), zero-dependency **Wall of Love & Customer Testimonial Embed** starter kit for **HTML, React, Next.js, Vue/Nuxt, Framer, Webflow, and Shopify**—powered by [VouchKit](https://getvouchkit.cloud.run).
 
 [![Live App](https://img.shields.io/badge/Live%20App-getvouchkit.cloud.run-0D6E4F)](https://getvouchkit.cloud.run)
-[![Free PNG Card Maker](https://img.shields.io/badge/Free%20Tool-PNG%20Card%20Maker-141517)](https://getvouchkit.cloud.run/tools/testimonial-card-maker)
+[![Free PNG Card Maker](https://img.shields.io/badge/Free%20Tool-16:9%20%7C%201:1%20%7C%204:5%20Card%20Maker-141517)](https://getvouchkit.cloud.run/tools/testimonial-card-maker)
 [![Free Trust Badge](https://img.shields.io/badge/Free%20Tool-Star%20Badge%20Generator-D97706)](https://getvouchkit.cloud.run/tools/star-rating-badge)
+[![ROI Calculator](https://img.shields.io/badge/Free%20Tool-Social%20Proof%20ROI-0D6E4F)](https://getvouchkit.cloud.run/tools/roi-calculator)
 
 ## Why VouchKit?
 
 - **Sub-5 KB vanilla JS embed** — no heavy iframes, no CSS conflicts, no npm bloat
 - **Zero-login customer collection link** — customers submit 5-star reviews in 20 seconds
+- **Multi-ratio PNG & HTML social cards** — export `16:9` (X/LinkedIn), `1:1` (Square), `4:5` (Carousel), or standalone HTML
 - **Free forever tier** — 1 workspace + up to 5 published embedded reviews
-- **Honest indie pricing** — $9/mo Pro or **$29 one-time Founder Pass** to unlock unlimited reviews & remove branding (compare [VouchKit vs Testimonial.to](https://getvouchkit.cloud.run/vs/testimonial-to) · [VouchKit vs Senja](https://getvouchkit.cloud.run/vs/senja))
+- **Honest indie pricing** — $9/mo Pro or **$29 one-time Founder Pass** to unlock unlimited reviews & remove branding
+  - Compare: [VouchKit vs Testimonial.to](https://getvouchkit.cloud.run/vs/testimonial-to) · [vs Senja](https://getvouchkit.cloud.run/vs/senja) · [vs Boast.io](https://getvouchkit.cloud.run/vs/boast) · [vs Trustpilot Widgets](https://getvouchkit.cloud.run/vs/trustpilot)
 
 ---
 
@@ -27,37 +30,29 @@ A featherweight (<5 KB), zero-dependency **Wall of Love & Customer Testimonial E
 
 ---
 
-## Framework & Platform Snippets
+## Drop-In Framework & Platform Components
 
-### React / Next.js (App Router & Pages Router)
-See [`examples/react-nextjs.tsx`](./examples/react-nextjs.tsx) or read the [Next.js Embed Guide](https://getvouchkit.cloud.run/embed/nextjs):
-
-```tsx
-import Script from 'next/script';
-
-export function TestimonialsSection({ slug }: { slug: string }) {
-  return (
-    <section>
-      <div data-vouchkit-space={slug} />
-      <Script src="https://getvouchkit.cloud.run/embed.js" strategy="lazyOnload" />
-    </section>
-  );
-}
-```
-
-### Framer, Webflow & Shopify
-- **Framer:** Insert an **Embed (HTML)** component and paste the 2-line snippet ([Framer guide](https://getvouchkit.cloud.run/embed/framer))
-- **Webflow:** Drop a **Code Embed** block above your pricing section ([Webflow guide](https://getvouchkit.cloud.run/embed/webflow))
-- **Shopify:** Add a **Custom Liquid** section in your Theme Editor ([Shopify guide](https://getvouchkit.cloud.run/embed/shopify))
-- **Plain HTML:** See [`examples/vanilla.html`](./examples/vanilla.html)
+| Platform / Stack | Ready-to-Copy File | Guide |
+| :--- | :--- | :--- |
+| **React / Next.js** | [`examples/react-nextjs.tsx`](./examples/react-nextjs.tsx) | [Next.js Guide](https://getvouchkit.cloud.run/embed/nextjs) |
+| **Framer (Code Component)** | [`examples/framer-component.tsx`](./examples/framer-component.tsx) | [Framer Guide](https://getvouchkit.cloud.run/embed/framer) |
+| **Shopify (Liquid Section)** | [`examples/shopify-section.liquid`](./examples/shopify-section.liquid) | [Shopify Guide](https://getvouchkit.cloud.run/embed/shopify) |
+| **Vue 3 / Nuxt** | [`examples/vue-component.vue`](./examples/vue-component.vue) | — |
+| **Webflow** | Paste 2-line HTML in Code Embed | [Webflow Guide](https://getvouchkit.cloud.run/embed/webflow) |
+| **Plain HTML** | [`examples/vanilla.html`](./examples/vanilla.html) | — |
+| **Hero Star Trust Badge** | [`examples/trust-badge.html`](./examples/trust-badge.html) | [Generator](https://getvouchkit.cloud.run/tools/star-rating-badge) |
 
 ---
 
-## Free Browser Tools (Zero Signup Required)
+## Free Zero-Signup Browser Tools
 
-- **[Testimonial Screenshot PNG Card Maker](https://getvouchkit.cloud.run/tools/testimonial-card-maker)** — Export crisp 1200×675 social proof cards for X, LinkedIn, and Product Hunt.
-- **[Star Rating & Trust Badge Generator](https://getvouchkit.cloud.run/tools/star-rating-badge)** — Copy-paste pure HTML/CSS hero trust badges ([`examples/trust-badge.html`](./examples/trust-badge.html)).
-- **[Review Request Scripts](https://getvouchkit.cloud.run)** — Proven Email, WhatsApp/Slack, and LinkedIn templates that actually get replies.
+- **[Testimonial Card Studio](https://getvouchkit.cloud.run/tools/testimonial-card-maker)** — Export crisp `16:9`, `1:1`, or `4:5` PNG cards + copy-paste HTML cards.
+- **[Star Rating & Trust Badge Generator](https://getvouchkit.cloud.run/tools/star-rating-badge)** — Zero-dependency hero social proof badges.
+- **[Social Proof ROI Calculator](https://getvouchkit.cloud.run/tools/roi-calculator)** — Model conversion lift from adding reviews above your pricing table.
+
+## Built For
+
+[SaaS Founders](https://getvouchkit.cloud.run/for/saas) · [Freelancers](https://getvouchkit.cloud.run/for/freelancers) · [Agencies](https://getvouchkit.cloud.run/for/agencies) · [Coaches](https://getvouchkit.cloud.run/for/coaches) · [Course Creators](https://getvouchkit.cloud.run/for/courses)
 
 ## License
 

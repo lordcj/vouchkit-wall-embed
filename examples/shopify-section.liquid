@@ -1,0 +1,38 @@
+{% comment %}
+  VouchKit Wall of Love — Shopify Theme Section
+  Save as sections/vouchkit-wall.liquid in your Shopify theme.
+  Create your free Space Slug at https://getvouchkit.cloud.run/app
+{% endcomment %}
+
+<section style="max-width: 1120px; margin: 48px auto; padding: 0 20px;">
+  {% if section.settings.heading != blank %}
+    <h2 style="text-align: center; margin-bottom: 24px;">{{ section.settings.heading }}</h2>
+  {% endif %}
+  <div data-vouchkit-space="{{ section.settings.space_slug | escape }}"></div>
+  <script async src="https://getvouchkit.cloud.run/embed.js"></script>
+</section>
+
+{% schema %}
+{
+  "name": "VouchKit Wall of Love",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "Loved by our customers"
+    },
+    {
+      "type": "text",
+      "id": "space_slug",
+      "label": "VouchKit Space Slug",
+      "default": "your-space-slug"
+    }
+  ],
+  "presets": [
+    {
+      "name": "VouchKit Wall of Love"
+    }
+  ]
+}
+{% endschema %}
