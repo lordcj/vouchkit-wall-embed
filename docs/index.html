@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VouchKit Embed Kit — Free Sub-5KB Wall of Love for Any Stack</title>
+    <title>VouchKit Embed Kit — Free Sub-5KB Wall of Love &amp; Live SVG Cards</title>
     <meta
       name="description"
-      content="Zero-dependency Wall of Love & customer testimonial embed components for React, Next.js, Framer, Webflow, Shopify, WordPress, Vue, Astro, and Svelte. Powered by VouchKit."
+      content="Zero-dependency Wall of Love &amp; dynamic SVG customer testimonial cards for React, Next.js, Framer, Webflow, Shopify, WordPress, Carrd, Notion, and GitHub READMEs. Powered by VouchKit."
     />
     <link rel="canonical" href="https://getvouchkit.cloud.run" />
     <style>
@@ -26,11 +26,11 @@
         font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
         line-height: 1.6;
       }
-      .wrap { max-width: 920px; margin: 0 auto; padding: 56px 24px 80px; }
+      .wrap { max-width: 940px; margin: 0 auto; padding: 56px 24px 80px; }
       h1 { font-family: Georgia, serif; font-size: clamp(36px, 5vw, 54px); font-weight: 400; line-height: 1.08; margin: 0 0 16px; }
-      .sub { font-size: 18px; color: var(--muted); max-width: 660px; margin: 0 0 28px; }
-      .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
-      .btn { display: inline-block; padding: 12px 20px; border-radius: 9px; font-weight: 600; text-decoration: none; font-size: 14px; }
+      .sub { font-size: 18px; color: var(--muted); max-width: 680px; margin: 0 0 24px; }
+      .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
+      .btn { display: inline-block; padding: 11px 18px; border-radius: 9px; font-weight: 600; text-decoration: none; font-size: 14px; }
       .btn-primary { background: var(--brand); color: #fff; }
       .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid #d4cfc5; }
       .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 20px; }
@@ -40,6 +40,7 @@
       .tile:hover { border-color: var(--brand); }
       .tile strong { display: block; margin-bottom: 4px; color: var(--brand); }
       .tile span { font-size: 13px; color: var(--muted); }
+      .svg-demo { display: block; max-width: 100%; height: auto; margin: 14px 0 0; border-radius: 12px; }
       footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
       footer a { color: var(--ink); }
     </style>
@@ -47,39 +48,65 @@
   <body>
     <main class="wrap">
       <div style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:10px;">
-        Open-Source Embed Kit · MIT Licensed
+        Open-Source Embed Kit v1.2 · MIT Licensed
       </div>
-      <h1>Sub-5 KB Wall of Love Embed for Every Website Stack.</h1>
+      <h1>Sub-5 KB Wall of Love &amp; Live SVG Cards for Every Stack.</h1>
       <p class="sub">
-        Collect customer reviews with a zero-login link, export 16:9 / 1:1 / 4:5 PNG social proof cards, and embed a
-        blazing-fast testimonial wall in 2 lines of HTML—free forever up to 5 reviews, or $9/mo ($29 one-time Founder
-        Pass).
+        Collect customer reviews with a zero-login link, export 16:9 / 1:1 / 4:5 PNG cards or zero-JS SVG cards for
+        GitHub READMEs and Notion, and embed a fast Wall of Love in 2 lines—free forever up to 5 reviews, or $9/mo
+        ($29 one-time Founder Pass).
       </p>
+
+      <div style="margin-bottom: 22px;">
+        <a href="https://getvouchkit.cloud.run">
+          <img src="https://getvouchkit.cloud.run/api/badge/demo.svg?theme=paper" alt="VouchKit live rating badge" style="max-width:100%;height:auto;" />
+        </a>
+      </div>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="https://getvouchkit.cloud.run/app">Create Free Space →</a>
+        <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/github-readme-testimonial">README &amp; Email SVG Card</a>
         <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/testimonial-card-maker">Free PNG Card Maker</a>
-        <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/star-rating-badge">Free Star Badge Maker</a>
-        <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/roi-calculator">Social Proof ROI Calculator</a>
+        <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/star-rating-badge">Star Badge Maker</a>
+        <a class="btn btn-secondary" href="https://getvouchkit.cloud.run/tools/roi-calculator">ROI Calculator</a>
       </div>
 
       <section class="card">
-        <h2 style="margin:0 0 8px;font-size:20px;">2-Line Universal Embed</h2>
+        <h2 style="margin:0 0 8px;font-size:20px;">Live Zero-JS SVG Testimonial Card (GitHub README, Notion &amp; Email)</h2>
         <p style="margin:0 0 12px;font-size:14px;color:var(--muted);">
-          Works on plain HTML, React, Next.js, Framer, Webflow, Shopify, WordPress, Vue, Astro, and SvelteKit with zero CSS conflicts.
+          Embed verified customer quotes wherever JavaScript isn’t allowed—renders natively as an image everywhere.
+        </p>
+        <a href="https://getvouchkit.cloud.run/tools/github-readme-testimonial">
+          <img
+            class="svg-demo"
+            src="https://getvouchkit.cloud.run/api/card.svg?quote=We%20replaced%20a%20bloated%20%2449%2Fmonth%20testimonial%20widget%20with%20one%20line%20of%20VouchKit%20embed%20code.%20Page%20speed%20and%20signups%20jumped%20immediately.&author=Claire%20Bennett&role=Co-Founder%2C%20BriefFlow&rating=5&theme=studio"
+            alt="Live VouchKit SVG testimonial card demo"
+          />
+        </a>
+      </section>
+
+      <section class="card">
+        <h2 style="margin:0 0 8px;font-size:20px;">2-Line Universal Website Embed</h2>
+        <p style="margin:0 0 12px;font-size:14px;color:var(--muted);">
+          Works on plain HTML, React, Next.js, Framer, Webflow, Shopify, WordPress, Carrd, Vue, Astro, and SvelteKit with zero CSS conflicts.
         </p>
         <pre>&lt;div data-vouchkit-space="your-space-slug"&gt;&lt;/div&gt;
 &lt;script async src="https://getvouchkit.cloud.run/embed.js"&gt;&lt;/script&gt;</pre>
       </section>
 
-      <h2 style="font-size:22px;margin:32px 0 14px;">Platform Guides & Comparisons</h2>
+      <h2 style="font-size:22px;margin:32px 0 14px;">Platform Guides &amp; Honest Comparisons</h2>
       <div class="grid">
         <a class="tile" href="https://getvouchkit.cloud.run/embed/framer"><strong>Framer Guide</strong><span>Drop-in Code Component with Property Controls</span></a>
         <a class="tile" href="https://getvouchkit.cloud.run/embed/webflow"><strong>Webflow Guide</strong><span>Zero-bloat Code Embed setup in 60 seconds</span></a>
         <a class="tile" href="https://getvouchkit.cloud.run/embed/shopify"><strong>Shopify Guide</strong><span>Native Liquid Section with Theme Editor schema</span></a>
-        <a class="tile" href="https://getvouchkit.cloud.run/embed/nextjs"><strong>Next.js & React</strong><span>Lazy-loaded component with near-100 Lighthouse</span></a>
-        <a class="tile" href="https://getvouchkit.cloud.run/vs/testimonial-to"><strong>VouchKit vs Testimonial.to</strong><span>Save $240+/year with $9/mo or $29 lifetime</span></a>
-        <a class="tile" href="https://getvouchkit.cloud.run/vs/senja"><strong>VouchKit vs Senja</strong><span>Simple solo-founder alternative without bloat</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/embed/nextjs"><strong>Next.js &amp; React</strong><span>Lazy-loaded component with near-100 Lighthouse</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/embed/wordpress"><strong>WordPress Guide</strong><span>Custom HTML snippet — no heavy PHP plugin</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/embed/carrd"><strong>Carrd Guide</strong><span>1-line Wall of Love or zero-JS SVG card</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/embed/notion"><strong>Notion &amp; GitHub README</strong><span>Live auto-updating SVG rating pills &amp; quote cards</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/vs/testimonial-to"><strong>vs Testimonial.to</strong><span>Save $240+/year with $9/mo or $29 lifetime</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/vs/senja"><strong>vs Senja</strong><span>Simple solo-founder alternative without bloat</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/vs/famewall"><strong>vs Famewall</strong><span>Sub-5KB embed + $29 one-time Founder Pass</span></a>
+        <a class="tile" href="https://getvouchkit.cloud.run/vs/shapo"><strong>vs Shapo</strong><span>Zero-JS SVG cards + lifetime deal option</span></a>
       </div>
 
       <footer>
