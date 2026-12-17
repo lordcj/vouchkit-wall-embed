@@ -37,7 +37,10 @@ A featherweight (<5 KB), zero-dependency **Wall of Love & Customer Testimonial E
 | **React / Next.js** | [`examples/react-nextjs.tsx`](./examples/react-nextjs.tsx) | [Next.js Guide](https://getvouchkit.cloud.run/embed/nextjs) |
 | **Framer (Code Component)** | [`examples/framer-component.tsx`](./examples/framer-component.tsx) | [Framer Guide](https://getvouchkit.cloud.run/embed/framer) |
 | **Shopify (Liquid Section)** | [`examples/shopify-section.liquid`](./examples/shopify-section.liquid) | [Shopify Guide](https://getvouchkit.cloud.run/embed/shopify) |
+| **WordPress (Shortcode)** | [`examples/wordpress-shortcode.php`](./examples/wordpress-shortcode.php) | — |
 | **Vue 3 / Nuxt** | [`examples/vue-component.vue`](./examples/vue-component.vue) | — |
+| **Astro** | [`examples/astro-component.astro`](./examples/astro-component.astro) | — |
+| **Svelte / SvelteKit** | [`examples/svelte-component.svelte`](./examples/svelte-component.svelte) | — |
 | **Webflow** | Paste 2-line HTML in Code Embed | [Webflow Guide](https://getvouchkit.cloud.run/embed/webflow) |
 | **Plain HTML** | [`examples/vanilla.html`](./examples/vanilla.html) | — |
 | **Hero Star Trust Badge** | [`examples/trust-badge.html`](./examples/trust-badge.html) | [Generator](https://getvouchkit.cloud.run/tools/star-rating-badge) |
