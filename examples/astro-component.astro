@@ -1,0 +1,13 @@
+---
+// VouchKit Wall of Love — Astro Component
+// Create your free Space Slug at https://getvouchkit.cloud.run/app
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+---
+
+<section class="vouchkit-wrapper">
+  <div data-vouchkit-space={slug}></div>
+  <script async src="https://getvouchkit.cloud.run/embed.js"></script>
+</section>
