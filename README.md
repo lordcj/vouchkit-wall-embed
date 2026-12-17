@@ -86,6 +86,10 @@ JavaScript widgets don't work in GitHub `README.md`, Notion, Substack, or Gmail 
 
 [SaaS Founders](https://getvouchkit.cloud.run/for/saas) · [Freelancers](https://getvouchkit.cloud.run/for/freelancers) · [Agencies](https://getvouchkit.cloud.run/for/agencies) · [Coaches](https://getvouchkit.cloud.run/for/coaches) · [Course Creators](https://getvouchkit.cloud.run/for/courses)
 
+## Read the Architecture
+
+- **Engineering Deep Dive (DEV.to):** [How we built a <5 KB Wall of Love & Zero-JS Dynamic SVG Testimonial Engine](https://dev.to/vouchkit_4a4df9f5c19c1ac5/i-built-a-5-kb-zero-dependency-wall-of-love-dynamic-svg-testimonial-engine-no-iframes-59j3)
+
 ## License
 
 MIT — use freely in personal and commercial projects.
